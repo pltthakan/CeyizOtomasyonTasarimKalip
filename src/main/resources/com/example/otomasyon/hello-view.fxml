@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.collections.FXCollections?>
+
+<?import java.lang.String?>
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.otomasyon.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <!-- === ÜRÜN GİRİŞİ === -->
+    <Label text="Ürün Bilgileri" style="-fx-font-weight: bold"/>
+    <ComboBox fx:id="urunTipiComboBox" prefWidth="200.0">
+        <items>
+            <FXCollections fx:factory="observableArrayList">
+                <String fx:value="Nevresim"/>
+                <String fx:value="Perde"/>
+            </FXCollections>
+        </items>
+    </ComboBox>
+
+    <TextField fx:id="urunIDField" promptText="Ürün ID"/>
+    <TextField fx:id="fiyatField" promptText="Fiyat"/>
+    <TextField fx:id="renkField" promptText="Renk" visible="false"/>
+    <TextField fx:id="boyutField" promptText="Boyut" visible="false"/>
+    <TextField fx:id="desenField" promptText="Desen" visible="false"/>
+    <TextField fx:id="uzunlukField" promptText="Uzunluk" visible="false"/>
+    <Button text="Ürün Ekle" onAction="#onUrunEkleButtonClick"/>
+
+    <!-- === SATICI GİRİŞİ === -->
+    <Label text="Satıcı Bilgileri" style="-fx-font-weight: bold"/>
+    <TextField fx:id="saticiAdSoyadField" promptText="Satıcı Ad Soyad"/>
+    <TextField fx:id="saticiTelefonField" promptText="Satıcı Telefon"/>
+    <Button text="Satıcı Ekle" onAction="#onSaticiEkleButtonClick"/>
+
+    <!-- === MÜŞTERİ GİRİŞİ === -->
+    <Label text="Müşteri Bilgileri" style="-fx-font-weight: bold"/>
+    <TextField fx:id="musteriAdSoyadField" promptText="Müşteri Ad Soyad"/>
+    <TextField fx:id="musteriTelefonField" promptText="Müşteri Telefon"/>
+    <Button text="Müşteri Ekle" onAction="#onMusteriEkleButtonClick"/>
+
+    <!-- === MESAJ ALANI === -->
+    <Label fx:id="welcomeText"/>
+</VBox>
