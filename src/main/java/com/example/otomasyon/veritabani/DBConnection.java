@@ -7,7 +7,7 @@ public class DBConnection {
     private Connection connection;
     private final String url = "jdbc:postgresql://localhost:5432/ceyizciotomasyonu"; // Veritabanı adı
     private final String username = "postgres";  // PostgreSQL kullanıcı adı
-    private final String password = "123456taha";  // PostgreSQL şifresi
+    private final String password = "7478";  // PostgreSQL şifresi
 
     // Private constructor, singleton pattern
     private DBConnection() {

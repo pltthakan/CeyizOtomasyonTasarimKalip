@@ -8,10 +8,10 @@ public class Musteri {
     private List<String> telefonNumarası; // Multivalued Attribute
 
     // Constructor
-    public Musteri(String tc, String adres) {
+    public Musteri(String tc, String adres, List<String> telefon) {
         this.tc = tc;
         this.adres = adres;
-        this.telefonNumarası = telefonNumarası;
+        this.telefonNumarası = telefon;
     }
 
     // Getter ve Setter
